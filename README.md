@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0485-max-consecutive-ones](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/1470-shuffle-the-array) |
@@ -49,4 +50,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0141-linked-list-cycle) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
