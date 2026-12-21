@@ -31,4 +31,12 @@
 | [0181-employees-earning-more-than-their-managers](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0584-find-customer-referee](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0584-find-customer-referee) |
 | [0620-not-boring-movies](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0620-not-boring-movies) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
