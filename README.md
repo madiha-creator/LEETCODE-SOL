@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0001-two-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0485-max-consecutive-ones](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0645-set-mismatch) |
@@ -12,6 +13,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0141-linked-list-cycle) |
 | [0645-set-mismatch](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0645-set-mismatch) |
 ## Bit Manipulation
