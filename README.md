@@ -10,6 +10,7 @@
 | [0485-max-consecutive-ones](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/1470-shuffle-the-array) |
+| [1672-richest-customer-wealth](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
@@ -70,4 +71,8 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0042-trapping-rain-water) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
