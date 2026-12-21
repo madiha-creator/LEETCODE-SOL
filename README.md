@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0001-two-sum) |
 | [0042-trapping-rain-water](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0283-move-zeroes](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/1470-shuffle-the-array) |
@@ -54,6 +55,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0141-linked-list-cycle) |
+| [0283-move-zeroes](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0283-move-zeroes) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
