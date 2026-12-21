@@ -24,4 +24,8 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/1929-concatenation-of-array) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
