@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0645-set-mismatch) |
+| [1929-concatenation-of-array](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -17,4 +18,8 @@
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/0645-set-mismatch) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/madiha-creator/LEETCODE-SOL/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
